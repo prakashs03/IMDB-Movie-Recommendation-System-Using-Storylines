@@ -73,10 +73,6 @@ python run_recommendations.py
 - Enter a **movie name** or a **custom storyline**.
 - System outputs **top 5 recommended movies**.
 
-### 2. Streamlit App
-```bash
-streamlit run app.py
-```
 - Select a movie from the dropdown **or** type a storyline.
 - Click **Get Recommendations**.
 - See top 5 recommended movies dynamically.
@@ -103,9 +99,4 @@ A young wizard begins his journey at a magical school where he makes friends and
 - Fully **interactive Streamlit interface** for live recommendations.
 - Uses **TF-IDF + Cosine Similarity** for accurate content-based recommendations.
 - Dataset and scripts are **well-structured** for scalability and reuse.
-
----
-
-## License
-This project is released under the MIT License.
 

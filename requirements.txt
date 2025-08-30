@@ -1,0 +1,19 @@
+# Web scraping
+selenium
+webdriver-manager
+
+# Data manipulation
+pandas
+numpy
+scipy
+joblib
+
+# Machine learning / NLP
+scikit-learn
+nltk
+spacy
+
+# Visualization / App
+matplotlib
+seaborn
+streamlit
